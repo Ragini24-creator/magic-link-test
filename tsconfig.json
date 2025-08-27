@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["node"],           // needed for Node types
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+
+    // IMPORTANT:
+    "rootDir": ".",             // source root (current folder)
+    "outDir": "dist"            // compiled JS + .d.ts goes here
+  },
+  "include": ["index.ts", "middleware.ts"]
+}
